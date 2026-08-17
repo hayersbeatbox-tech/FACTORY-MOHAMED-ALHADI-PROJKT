@@ -1,16 +1,16 @@
 const SCENES = [
-  { id: "I", label: "Desert", audio: "audio/n01.mp3", caption: "On the Red Sea edge of Port Sudan, twenty-six thousand square metres are measured, and held.", ms: 11000 },
-  { id: "II", label: "Approach", audio: "audio/n02.mp3", caption: "Cream masonry. Deep fins. The halls recede in light metal.", ms: 9500 },
-  { id: "III", label: "Door", audio: "audio/n03.mp3", caption: "The floor lifts one metre twenty. The city stays outside.", ms: 8000 },
-  { id: "IV", label: "Court", audio: "audio/n04.mp3", caption: "Three halls turn inward. Shade, planting, the one place the campus breathes.", ms: 10000 },
-  { id: "V", label: "Air", audio: "audio/n05.mp3", caption: "Cool air at the north. Water. Warm air rising. The roof lets it go.", ms: 10000 },
-  { id: "VI", label: "Glass", audio: "audio/n06.mp3", caption: "Unload. Cut. Edge. Temper.", ms: 9000 },
-  { id: "VII", label: "Aluminium", audio: "audio/n07.mp3", caption: "Heat. Extrude. A long rest. Then age.", ms: 8000 },
-  { id: "VIII", label: "Steel", audio: "audio/n08.mp3", caption: "Plasma. Form. Weld. Coat.", ms: 8500 },
-  { id: "IX", label: "Loop", audio: "audio/n09.mp3", caption: "Trucks enter one way. Raw in. Finished out.", ms: 8500 },
-  { id: "X", label: "Quiet", audio: "audio/n10.mp3", caption: "The administrative wing is taller, calmer, shaded.", ms: 8500 },
-  { id: "XI", label: "Leave", audio: "audio/n11.mp3", caption: "From hall to court to desert sky.", ms: 8500 },
-  { id: "XII", label: "End", audio: "audio/n12.mp3", caption: "Building Materials Factory. Port Sudan.", ms: 10000 }
+  { id: "I", label: "Desert", audio: "n01.mp3", caption: "On the Red Sea edge of Port Sudan, twenty-six thousand square metres are measured, and held.", ms: 11000 },
+  { id: "II", label: "Approach", audio: "n02.mp3", caption: "Cream masonry. Deep fins. The halls recede in light metal.", ms: 9500 },
+  { id: "III", label: "Door", audio: "n03.mp3", caption: "The floor lifts one metre twenty. The city stays outside.", ms: 8000 },
+  { id: "IV", label: "Court", audio: "n04.mp3", caption: "Three halls turn inward. Shade, planting, the one place the campus breathes.", ms: 10000 },
+  { id: "V", label: "Air", audio: "n05.mp3", caption: "Cool air at the north. Water. Warm air rising. The roof lets it go.", ms: 10000 },
+  { id: "VI", label: "Glass", audio: "n06.mp3", caption: "Unload. Cut. Edge. Temper.", ms: 9000 },
+  { id: "VII", label: "Aluminium", audio: "n07.mp3", caption: "Heat. Extrude. A long rest. Then age.", ms: 8000 },
+  { id: "VIII", label: "Steel", audio: "n08.mp3", caption: "Plasma. Form. Weld. Coat.", ms: 8500 },
+  { id: "IX", label: "Loop", audio: "n09.mp3", caption: "Trucks enter one way. Raw in. Finished out.", ms: 8500 },
+  { id: "X", label: "Quiet", audio: "n10.mp3", caption: "The administrative wing is taller, calmer, shaded.", ms: 8500 },
+  { id: "XI", label: "Leave", audio: "n11.mp3", caption: "From hall to court to desert sky.", ms: 8500 },
+  { id: "XII", label: "End", audio: "n12.mp3", caption: "Building Materials Factory. Port Sudan.", ms: 10000 }
 ];
 
 const scenesEl = [...document.querySelectorAll(".scene")];
