@@ -25,7 +25,7 @@ body.ui-on { cursor: default; }
   position: absolute; inset: 0;
   background:
     linear-gradient(180deg, rgba(7,7,6,.55) 0%, rgba(7,7,6,.82) 100%),
-    url("img/11-exit.jpg") center / cover no-repeat;
+    url("img/-exit.jpg") center / cover no-repeat;
   filter: saturate(0.55) contrast(1.05);
   transform: scale(1.06);
   animation: introKen 28s linear both;
