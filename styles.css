@@ -92,8 +92,6 @@ body.ui-on { cursor: default; }
   font-family: inherit;
 }
 .watch:hover, .watch:focus-visible { background: #fff; }
-.dl { margin: 0.9rem 0 0; }
-.dl a { color: #cfc6b6; font-size: 0.75rem; font-family: system-ui, sans-serif; }
 .fade-line { opacity: 0; transform: translateY(10px); animation: rise 1.15s var(--ease) forwards; }
 .d1 { animation-delay: 0.15s; }
 .d2 { animation-delay: 0.4s; }
